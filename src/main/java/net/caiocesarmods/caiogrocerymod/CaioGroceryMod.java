@@ -1,6 +1,7 @@
 package net.caiocesarmods.caiogrocerymod;
 
 import com.mojang.logging.LogUtils;
+import net.caiocesarmods.caiogrocerymod.block.ModBlocks;
 import net.caiocesarmods.caiogrocerymod.item.ModCreativeModeTabs;
 import net.caiocesarmods.caiogrocerymod.item.ModItems;
 import net.minecraft.world.item.CreativeModeTabs;
@@ -28,6 +29,7 @@ public class CaioGroceryMod {
         ModCreativeModeTabs.register(modEventBus);
 
         ModItems.register(modEventBus);
+        ModBlocks.register(modEventBus);
 
         modEventBus.addListener(this::commonSetup);
 

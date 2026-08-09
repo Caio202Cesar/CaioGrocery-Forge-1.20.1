@@ -18,6 +18,8 @@ public class ModCreativeModeTabs {
                     .title(Component.translatable("creativetab.caio_grocery_tab"))
                     .displayItems((pParameters, pOutput) -> {
                         pOutput.accept(ModItems.JAR.get());
+                        pOutput.accept(ModItems.ICE_CREAM_CONE.get());
+                        pOutput.accept(ModItems.MILK_SKIN.get());
                         pOutput.accept(ModItems.BUTTER_PIECE.get());
 
                         //pOutput.accept(Items.DIAMOND);
