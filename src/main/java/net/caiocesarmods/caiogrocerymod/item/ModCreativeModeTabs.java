@@ -22,6 +22,8 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModItems.MILK_SKIN.get());
                         pOutput.accept(ModItems.BUTTER_PIECE.get());
                         pOutput.accept(ModItems.CARAMEL.get());
+                        pOutput.accept(ModItems.RAW_TOAST.get());
+                        pOutput.accept(ModItems.TOAST.get());
 
                         //pOutput.accept(Items.DIAMOND);
 

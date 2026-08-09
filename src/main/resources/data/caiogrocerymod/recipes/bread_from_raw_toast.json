@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "caiogrocerymod:raw_toast"
+    }
+  },
+  "result": {
+    "item": "minecraft:bread"
+  }
+}
