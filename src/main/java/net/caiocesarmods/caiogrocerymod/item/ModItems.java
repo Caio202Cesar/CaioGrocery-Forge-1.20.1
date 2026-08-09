@@ -19,6 +19,9 @@ public class ModItems {
     public static final RegistryObject<Item> JUJUBE = ITEMS.register("jujube",
             () -> new Item(new Item.Properties()));
 
+    public static final RegistryObject<Item> CARAMEL = ITEMS.register("caramel",
+            () -> new Item(new Item.Properties()));
+
     public static final RegistryObject<Item> MILK_SKIN = ITEMS.register("milk_skin",
             () -> new Item(new Item.Properties()));
     public static final RegistryObject<Item> BUTTER_PIECE = ITEMS.register("butter_piece",
