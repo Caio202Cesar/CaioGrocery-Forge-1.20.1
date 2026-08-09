@@ -1,6 +1,7 @@
 package net.caiocesarmods.caiogrocerymod;
 
 import com.mojang.logging.LogUtils;
+import net.caiocesarmods.caiogrocerymod.item.ModCreativeModeTabs;
 import net.caiocesarmods.caiogrocerymod.item.ModItems;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraftforge.api.distmarker.Dist;
@@ -24,6 +25,8 @@ public class CaioGroceryMod {
     public CaioGroceryMod(FMLJavaModLoadingContext context) {
         IEventBus modEventBus = context.getModEventBus();
 
+        ModCreativeModeTabs.register(modEventBus);
+
         ModItems.register(modEventBus);
 
         modEventBus.addListener(this::commonSetup);
@@ -40,8 +43,8 @@ public class CaioGroceryMod {
     // Add the example block item to the building blocks tab
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
         if(event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
-            event.accept(ModItems.JAR);
-            event.accept(ModItems.BUTTER_PIECE);
+            //event.accept(ModItems.JAR);
+            //event.accept(ModItems.BUTTER_PIECE);
         }
     }
 
